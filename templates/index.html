@@ -1,0 +1,33 @@
+{% extends 'layout/master.html'%}
+
+{% block content %}
+<div class="container">
+    <a href="/create" class="btn btn-success mt-3">Create New Work</a>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in items %}
+
+            <tr>
+                <td>{{ item.id }}</td>
+                <td>
+                    <div class="container">
+                        <a href="/view/{{item.id}}">{{ item.title }}</a>
+                        <br>
+                        <p>Description: {{ item.description }}</p>
+                        <small>{{ item.date_created.strftime("%Y-%m-%d, %H:%M") }}</small>
+                    </div>
+                </td>
+            </tr>
+
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'layout/master.html'%}
+
+{% block content %}
+<div class="container">
+    <a href="/" class="btn btn-danger mt-3">Go Back</a>
+    <div class="container mt-3">
+        <h4>{{items.title}}</h4>
+        <p>{{items.description}}</p>
+        <div class="container border">
+            <p style="white-space: pre-line">
+                {{items.content}}
+            </p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

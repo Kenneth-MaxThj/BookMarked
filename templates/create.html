@@ -1,0 +1,20 @@
+{% extends 'layout/master.html'%}
+
+{% block content %}
+
+<div class="container">
+    <form action="/create" method="POST">
+        <label for="">Title</label>
+        <input type="text" name="title" id="title" required>
+        <br>
+        <label for="">Description</label>
+        <textarea name="description" id="description" required></textarea>
+        <br>
+        <label for="">Content</label>
+        <textarea name="content" id="content" required></textarea>
+        <br>
+        <button type="submit" class="mt-3">Submit</button>
+    </form>
+</div>
+
+{% endblock %}
