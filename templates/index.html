@@ -17,9 +17,12 @@
                 <td>{{ item.id }}</td>
                 <td>
                     <div class="container">
-                        <a href="/view/{{item.id}}">{{ item.title }}</a>
-                        <br>
+                        <a href="/view/{{item.id}}"><h3>{{ item.title }}</h3></a>
                         <p>Description: {{ item.description }}</p>
+                        <p>Characters: {{ item.characters }}</p>
+                        <p>Word Count: {{ item.word_count }}</p>
+                        <p>Vibes: {{ item.vibe }}</p>
+                        <p>Maturity: {{ item.maturity }}</p>
                         <small>{{ item.date_created.strftime("%Y-%m-%d, %H:%M") }}</small>
                     </div>
                 </td>
