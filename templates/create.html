@@ -12,7 +12,7 @@
         <input type="text" name="maturity" id="maturity" class="form-control" value="{{maturity_level if maturity_level}}">
         <br>
         <label for="" class="form-label">Characters</label>
-        <textarea name="characters" id="characters" required class="form-control">{{characters if characters}}</textarea>
+        <textarea name="characters" id="characters" required class="form-control">{% if characters %}{% for character in characters %}{{ character }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</textarea>
         <br>
         <label for="" class="form-label">Vibes</label>
         <input name="vibe" id="vibe" required class="form-control" value="{{vibe if vibe}}">

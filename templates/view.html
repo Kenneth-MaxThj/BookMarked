@@ -4,9 +4,30 @@
 <div class="container">
     <a href="/" class="btn btn-danger mt-3">Go Back</a>
     <div class="container mt-3">
-        <h4>{{items.title}}</h4>
-        <p>{{items.description}}</p>
-        <div class="container border">
+        <div class="container mb-5">
+            <div class="container mt-3 text-center">
+                <!-- <h2>{{items.title}}</h2> -->
+            </div>
+            <p>Summary:</p>
+            <div class="container border-top border-secondary">
+                <p>{{items.description}}</p>
+            </div>
+            <p>Characters:</p>
+            <div class="container border-top border-secondary">
+                <p>{{items.characters}}</p>
+            </div>
+            <p>Stats:</p>
+            <div class="container border-top border-secondary">
+                <p>Word Count: {{items.word_count}}</p>
+                <p>Published: {{items.date_created.date()}}</p>
+                <p>Tone: {{items.vibe}}</p>
+                <p>Maturity: {{items.maturity}}</p>
+            </div>
+        </div>
+        <div class="container mt-3 border-top border-secondary">
+            <div class="container text-center mt-3">
+                <h2>{{items.title}}</h2>
+            </div>
             <p style="white-space: pre-line">
                 {{items.content}}
             </p>
